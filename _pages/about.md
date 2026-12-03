@@ -38,6 +38,8 @@ redirect_from:
   </div>
 </div>
 
+{% comment %}
+Project showcase temporarily hidden; restore when project pages are ready.
 <div class="open-science-note">
   <div class="i18n-en"><p>I value reproducible and open research. Representative project pages and available code repositories are listed below; feedback and discussion are always welcome.</p></div>
   <div class="i18n-zh"><p>我重视可复现、开放的研究。下方整理了代表性项目主页与已公开的代码仓库，欢迎交流与反馈。</p></div>
@@ -72,10 +74,20 @@ redirect_from:
   </div>
 </div>
 
+{% endcomment %}
+
 <div class="news-section" id="news">
   <div class="section-kicker"><span class="i18n-en-inline">🔥 Updates</span><span class="i18n-zh-inline">🔥 最新动态</span></div>
   <div class="news-title"><span class="i18n-en-inline">News</span><span class="i18n-zh-inline">新闻动态</span></div>
   <div class="news-grid">
+    <div class="news-card">
+      <div class="news-date">2026.12</div>
+      <div class="news-text i18n-en">Our paper <strong>UMP-CAD</strong>, “Uncertainty-Aware Multimodal Probabilistic Modeling for Text-to-CAD Retrieval,” has been accepted by <strong>AAAI</strong>!</div>
+      <div class="news-text i18n-zh">我们的论文 <strong>UMP-CAD</strong>（面向文本到 CAD 检索的不确定性感知多模态概率建模）已被 <strong>AAAI</strong> 录用！</div>
+    </div>
+{% comment %}
+Earlier paper announcements temporarily hidden.
+
     <div class="news-card">
       <div class="news-date">2026.05</div>
       <div class="news-text i18n-en"><strong>Text-to-CAD Retrieval: a Strong Baseline</strong> is now available as an arXiv preprint.</div>
@@ -86,15 +98,41 @@ redirect_from:
       <div class="news-text i18n-en">The project page and code repository for <strong>MedStrucGen-ML</strong> are now public.</div>
       <div class="news-text i18n-zh"><strong>MedStrucGen-ML</strong> 项目页与代码仓库已公开。</div>
     </div>
+{% endcomment %}
   </div>
 </div>
 
 <h1 class="reference-section-title"><span class="i18n-en-inline">📝 Publications</span><span class="i18n-zh-inline">📝 论文</span></h1>
-<div class="paper-note"><span class="i18n-en-inline">Representative publications and preprints.</span><span class="i18n-zh-inline">代表性论文与预印本。</span></div>
+<div class="paper-note"><span class="i18n-en-inline">Accepted conference paper.</span><span class="i18n-zh-inline">已录用的会议论文。</span></div>
 
 <div id="publications-wrapper">
-  <h2 class="publication-group-title"><span class="i18n-en-inline">Selected Publications</span><span class="i18n-zh-inline">代表性论文</span></h2>
+  <h2 class="publication-group-title"><span class="i18n-en-inline">Conference Publications</span><span class="i18n-zh-inline">会议论文</span></h2>
 
+  <article class="paper-box floating-card">
+    <div class="paper-box-image">
+      <div>
+        <div class="badge">AAAI · Accepted</div>
+        <img src="{{ '/assets/publications/ump-cad/framework.webp' | relative_url }}" alt="UMP-CAD framework: Gaussian uncertainty modeling, reliability-guided fusion, and adaptive alignment" loading="lazy">
+      </div>
+    </div>
+    <div class="paper-box-text">
+      <p><strong>Uncertainty-Aware Multimodal Probabilistic Modeling for Text-to-CAD Retrieval</strong></p>
+      <p class="paper-authors">Xiaoling Luo, <span class="author-self">Daxiang Liu</span>, Chengliang Liu, Honghu Pan<sup>*</sup></p>
+      <p class="paper-authors"><span class="i18n-en-inline">Accepted by AAAI · <sup>*</sup> Corresponding author</span><span class="i18n-zh-inline">AAAI 录用 · <sup>*</sup> 通讯作者</span></p>
+      <div class="badge-container"><span class="inner-tag-badge">UMP-CAD</span><span class="inner-tag-badge">Text-to-CAD Retrieval</span><span class="inner-tag-badge">Uncertainty Modeling</span></div>
+      <div class="paper-link-container">
+        <a class="paper-link-btn" href="https://github.com/daxiangliu/UMP-CAD" target="_blank" rel="noopener noreferrer"><span class="i18n-en-inline">Code</span><span class="i18n-zh-inline">代码</span></a>
+        {% comment %}
+        Add a Paper button pointing to the official AAAI paper page when its URL is available.
+        Enable when the project page is ready:
+        <a class="paper-link-btn" href="{{ '/ump-cad/' | relative_url }}"><span class="i18n-en-inline">Project</span><span class="i18n-zh-inline">项目</span></a>
+        {% endcomment %}
+      </div>
+    </div>
+  </article>
+
+{% comment %}
+Earlier publications temporarily hidden; keep their source for later restoration.
   <article class="paper-box floating-card">
     <div class="paper-box-image">
       <div>
@@ -130,6 +168,7 @@ redirect_from:
       </div>
     </div>
   </article>
+{% endcomment %}
 </div>
 
 <h1 class="reference-section-title"><span class="i18n-en-inline">🎖 Honors and Awards</span><span class="i18n-zh-inline">🎖 荣誉与奖项</span></h1>

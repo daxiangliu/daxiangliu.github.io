@@ -1,4 +1,6 @@
 ---
+# Temporarily hidden; remove published: false to restore.
+published: false
 title: "Text-to-CAD Retrieval: a Strong Baseline"
 title_cn: "Text-to-CAD 检索：一个强基线"
 collection: publications
