@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Daxiang Liu，深圳大学计算机科学与技术硕士研究生，研究方向包括 Text-to-CAD 跨模态检索、CAD 表示学习与生成，以及医学图像分析。"
+excerpt: "Daxiang Liu，深圳大学计算机科学与技术硕士研究生，研究方向包括多模态学习、多模态大模型与生成式人工智能，同时关注医学图像处理。"
 author_profile: true
 classes:
   - reference-homepage
@@ -27,13 +27,13 @@ redirect_from:
 
   <div class="lang-panel active" data-lang-panel="en" role="tabpanel">
     <div class="research-intro">
-      <p>Welcome to my homepage! I am currently a master's student in Computer Science and Technology at <a href="https://www.szu.edu.cn/" target="_blank" rel="noopener noreferrer">Shenzhen University</a>. I received my bachelor's degree in Software Engineering from Harbin University of Science and Technology. My research interests mainly focus on <strong>AI for CAD / 3D, Text-to-CAD cross-modal retrieval, CAD representation learning and generation</strong>, with additional interests in medical image analysis and structured radiology report generation.</p>
+      <p>Welcome to my homepage! I am currently a master's student in Computer Science and Technology at <a href="https://www.szu.edu.cn/" target="_blank" rel="noopener noreferrer">Shenzhen University</a>. I received my bachelor's degree in Software Engineering from Harbin University of Science and Technology. My research interests mainly focus on <strong>multimodal learning, large multimodal models, and generative artificial intelligence</strong>, with additional interests in medical image processing.</p>
     </div>
   </div>
 
   <div class="lang-panel" data-lang-panel="zh" role="tabpanel">
     <div class="research-intro">
-      <p>欢迎来到我的主页！我目前在<a href="https://www.szu.edu.cn/" target="_blank" rel="noopener noreferrer">深圳大学</a>计算机科学与技术专业攻读硕士学位，本科毕业于哈尔滨理工大学软件工程专业。我的研究兴趣主要聚焦于<strong>面向 CAD / 3D 的人工智能方法、Text-to-CAD 跨模态检索、CAD 表示学习与生成</strong>，同时关注医学图像分析与结构化影像报告生成。</p>
+      <p>欢迎来到我的主页！我目前在<a href="https://www.szu.edu.cn/" target="_blank" rel="noopener noreferrer">深圳大学</a>计算机科学与技术专业攻读硕士学位，本科毕业于哈尔滨理工大学软件工程专业。我的研究兴趣主要聚焦于<strong>多模态学习、多模态大模型与生成式人工智能</strong>，同时关注医学图像处理。</p>
     </div>
   </div>
 </div>
@@ -119,7 +119,7 @@ Earlier paper announcements temporarily hidden.
       <p><strong>Uncertainty-Aware Multimodal Probabilistic Modeling for Text-to-CAD Retrieval</strong></p>
       <p class="paper-authors">Xiaoling Luo, <span class="author-self">Daxiang Liu</span>, Chengliang Liu, Honghu Pan<sup>*</sup></p>
       <p class="paper-authors"><span class="i18n-en-inline">Accepted by AAAI · <sup>*</sup> Corresponding author</span><span class="i18n-zh-inline">AAAI 录用 · <sup>*</sup> 通讯作者</span></p>
-      <div class="badge-container"><span class="inner-tag-badge">UMP-CAD</span><span class="inner-tag-badge">Text-to-CAD Retrieval</span><span class="inner-tag-badge">Uncertainty Modeling</span></div>
+      <div class="badge-container"><span class="inner-tag-badge">UMP-CAD</span><span class="inner-tag-badge">Multimodal Learning</span><span class="inner-tag-badge">Text-to-CAD Retrieval</span><span class="inner-tag-badge">Uncertainty Modeling</span></div>
       <div class="paper-link-container">
         <a class="paper-link-btn" href="https://github.com/daxiangliu/UMP-CAD" target="_blank" rel="noopener noreferrer"><span class="i18n-en-inline">Code</span><span class="i18n-zh-inline">代码</span></a>
         {% comment %}
