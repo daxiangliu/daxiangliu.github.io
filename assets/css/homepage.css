@@ -569,6 +569,17 @@ body.lang-en .i18n-en-list-wrap {
   box-shadow: 0 5px 14px rgba(254, 102, 123, 0.35);
 }
 
+.paper-link-btn--pending,
+.paper-link-btn--pending:hover {
+  border: 0;
+  background: #66758b;
+  font-family: inherit;
+  line-height: inherit;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
 .reference-list {
   color: #24292e;
   line-height: 1.7;
