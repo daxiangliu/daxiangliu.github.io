@@ -122,12 +122,11 @@ Earlier paper announcements temporarily hidden.
       <div class="badge-container"><span class="inner-tag-badge">UMP-CAD</span><span class="inner-tag-badge">Multimodal Learning</span><span class="inner-tag-badge">Text-to-CAD Retrieval</span><span class="inner-tag-badge">Uncertainty Modeling</span></div>
       <div class="paper-link-container">
         <button class="paper-link-btn paper-link-btn--pending" type="button" disabled aria-disabled="true" title="论文待公开 / Paper coming soon"><span class="i18n-en-inline">Paper (Coming soon)</span><span class="i18n-zh-inline">论文（待公开）</span></button>
-        <a class="paper-link-btn" href="https://github.com/daxiangliu/UMP-CAD" target="_blank" rel="noopener noreferrer"><span class="i18n-en-inline">Code</span><span class="i18n-zh-inline">代码</span></a>
+        <button class="paper-link-btn paper-link-btn--pending" type="button" disabled><span class="i18n-en-inline">Code (Coming soon)</span><span class="i18n-zh-inline">代码（待公开）</span></button>
         {% comment %}
         Add a Paper button pointing to the official AAAI paper page when its URL is available.
-        Enable when the project page is ready:
-        <a class="paper-link-btn" href="{{ '/ump-cad/' | relative_url }}"><span class="i18n-en-inline">Project</span><span class="i18n-zh-inline">项目</span></a>
         {% endcomment %}
+        <a class="paper-link-btn" href="{{ '/ump-cad/' | relative_url }}"><span class="i18n-en-inline">Project</span><span class="i18n-zh-inline">项目</span></a>
       </div>
     </div>
   </article>
