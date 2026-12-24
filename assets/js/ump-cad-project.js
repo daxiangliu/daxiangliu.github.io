@@ -1,5 +1,42 @@
 (() => {
   'use strict';
+  const toc = document.querySelector('.page-toc');
+  const wideScreen = window.matchMedia('(min-width: 1200px)');
+  const tocLinks = [...toc.querySelectorAll('a')];
+  const tocSections = tocLinks.map(link => document.querySelector(link.getAttribute('href')));
+  function syncTocLayout() {
+    toc.open = wideScreen.matches;
+  }
+  syncTocLayout();
+  wideScreen.addEventListener('change', syncTocLayout);
+  tocLinks.forEach(link => link.addEventListener('click', () => {
+    if (!wideScreen.matches) toc.open = false;
+  }));
+  let tocFramePending = false;
+  function updateToc() {
+    const readingLine = Math.min(180, window.innerHeight * 0.25);
+    let active = 0;
+    tocSections.forEach((section, index) => {
+      if (section.getBoundingClientRect().top <= readingLine) active = index;
+    });
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) active = tocLinks.length - 1;
+    tocLinks.forEach((link, index) => {
+      if (index === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    tocFramePending = false;
+  }
+  function scheduleTocUpdate() {
+    if (!tocFramePending) {
+      tocFramePending = true;
+      requestAnimationFrame(updateToc);
+    }
+  }
+  window.addEventListener('scroll', scheduleTocUpdate, {passive: true});
+  window.addEventListener('resize', scheduleTocUpdate);
+  window.addEventListener('load', scheduleTocUpdate);
+  updateToc();
+
   // Table 1 from the supplied UMP-CAD manuscript.
   const results = {
   "text": [

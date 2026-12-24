@@ -36,3 +36,34 @@
 .overview-copy p:last-child {
   margin-bottom: 0;
 }
+
+/* Persistent section navigation; reserve space for the rail on wide screens. */
+.page-toc{position:sticky;top:0;z-index:5;width:min(var(--max),calc(100% - 40px));margin:0 auto;background:#fff;border-bottom:1px solid var(--line)}
+.page-toc summary{padding:12px 0;font-size:14px;font-weight:600;cursor:pointer}
+.page-toc nav{display:grid;gap:2px;padding:0 0 14px}
+.page-toc .toc-title{display:none}
+.page-toc nav a{display:block;padding:7px 12px;border-left:2px solid var(--line);font-size:13px;line-height:1.5;color:var(--muted)}
+.page-toc nav a:hover{color:var(--blue);text-decoration:none;background:var(--soft)}
+.page-toc nav a[aria-current="location"]{color:var(--blue);border-left-color:var(--blue);background:#f0f5ff;font-weight:600}
+@media(min-width:1200px){
+  body{padding-left:200px}
+  .page-toc{position:fixed;left:24px;top:140px;width:156px;max-height:calc(100dvh - 170px);overflow-y:auto;margin:0;border:0;background:transparent}
+  .page-toc summary{display:none}
+  .page-toc .toc-title{display:block;margin:0 0 14px;padding-left:12px;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+}
+@media print{body{padding-left:0}.page-toc{display:none}}
+
+/* Read the motivation figure alongside its interpretation. */
+.overview-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:48px}
+.overview-layout .paper-figure{width:100%;max-width:560px;margin:0}
+.overview-layout .overview-copy{max-width:none;margin:0}
+.overview-copy .eyebrow{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.overview-copy h3{font-size:27px;font-weight:620;line-height:1.25;letter-spacing:-.6px;margin-bottom:18px}
+.overview-copy h4{font-size:16px;font-weight:600;line-height:1.4;margin:22px 0 7px}
+.overview-copy p:not(.eyebrow){font-size:15px;line-height:1.75;color:var(--muted);margin-bottom:0}
+.overview-copy strong{color:var(--ink);font-weight:600}
+@media(max-width:800px){
+  .overview-layout{grid-template-columns:1fr;gap:30px}
+  .overview-layout .paper-figure{max-width:520px;margin-inline:auto}
+  .overview-layout .overview-copy{max-width:620px;margin-inline:auto}
+}
