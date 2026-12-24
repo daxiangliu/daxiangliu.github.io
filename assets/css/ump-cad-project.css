@@ -67,3 +67,11 @@
   .overview-layout .paper-figure{max-width:520px;margin-inline:auto}
   .overview-layout .overview-copy{max-width:620px;margin-inline:auto}
 }
+
+/* Equal resource controls with a compact two-column layout on phones. */
+.resource-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,760px);margin-inline:auto;gap:10px}
+.resource-links .button{width:100%;min-width:0;height:56px;min-height:56px;padding:8px 12px;white-space:nowrap}
+.resource-links .button-label{display:flex;flex-direction:column;align-items:flex-start;gap:2px;line-height:1.2}
+.resource-links .button-label small{line-height:1.2}
+.resource-links .github-icon{fill:currentColor;stroke:none}
+@media(max-width:600px){.resource-links{grid-template-columns:repeat(2,minmax(0,1fr));max-width:390px}}
