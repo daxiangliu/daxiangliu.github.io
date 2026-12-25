@@ -1,5 +1,14 @@
+/* Keep wide equations within the article column on every screen size. */
+.page__content mjx-container {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 /* 全局属性 */
 .page__content {
+  overflow-x: auto;
   max-width: 860px; /* 设置最大宽度为860像素 */
   font-size: 1rem; /* 设置字体大小为1rem */
   color: var(--global-text-color); /* 自动适配明暗主题文本颜色 */

@@ -256,6 +256,7 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
+      main_class: reference-home-main
       comments: true
       share: true
       related: true

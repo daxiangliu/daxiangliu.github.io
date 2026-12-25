@@ -6,6 +6,10 @@
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/code-enhance.css?v=5"/>
 
+{% if page.main_class == 'reference-home-main' %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/site-shell.css"/>
+{% endif %}
+
 {% if page.custom_css %}
   {% for stylesheet in page.custom_css %}
 <link rel="stylesheet" href="{{ stylesheet | prepend: base_path }}"/>
